@@ -1,0 +1,1088 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Baby Alexia Belle Soliva 🌸</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #ffe6f0;
+    color: #873e62;
+    overflow-x: hidden;
+}
+
+#intro {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: radial-gradient(circle, #fff1f8, #ffc6df, #f7a6ca);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    transition: 1.5s;
+    overflow: hidden;
+}
+
+#intro h1 {
+    color: #c0447e;
+    font-size: clamp(30px, 7vw, 58px);
+    margin-bottom: 20px;
+    animation: glow 3s infinite;
+}
+
+#intro p {
+    line-height: 2;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    border-radius: 50px;
+    padding: 16px 35px;
+    background: linear-gradient(135deg, #f47db2, #ce4d89);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #e85d9d77;
+    transition: 0.4s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 35px #e85d9d;
+}
+
+.garden-intro {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 200px;
+    pointer-events: none;
+}
+
+.intro-flower {
+    position: absolute;
+    bottom: 0;
+    font-size: 65px;
+    animation: flowerGrow 3s ease-out infinite alternate;
+}
+
+.intro-flower:nth-child(1) {
+    left: 5%;
+}
+
+.intro-flower:nth-child(2) {
+    left: 25%;
+    animation-delay: 1s;
+}
+
+.intro-flower:nth-child(3) {
+    left: 50%;
+    animation-delay: 0.5s;
+}
+
+.intro-flower:nth-child(4) {
+    left: 75%;
+    animation-delay: 1.5s;
+}
+
+.intro-flower:nth-child(5) {
+    left: 90%;
+}
+
+.main {
+    display: none;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(180deg, #ffe4f0, #fff5fa, #ffd9e9);
+    animation: fadeIn 2s;
+}
+
+h2 {
+    color: #c0447e;
+    font-size: clamp(28px, 6vw, 45px);
+    margin: 25px 0;
+}
+
+.subtitle {
+    line-height: 2;
+    font-size: 17px;
+    margin: 20px auto;
+    max-width: 700px;
+}
+
+.garden {
+    height: 400px;
+    max-width: 650px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.lily {
+    width: 130px;
+    height: 300px;
+    position: relative;
+    transform-origin: bottom center;
+    animation: sway 4s ease-in-out infinite;
+}
+
+.lily:nth-child(2) {
+    animation-delay: -1.5s;
+}
+
+.lily:nth-child(3) {
+    animation-delay: -2.5s;
+}
+
+.stem {
+    position: absolute;
+    bottom: 0;
+    left: 63px;
+    height: 210px;
+    width: 6px;
+    background: linear-gradient(#83b66e, #347b4d);
+    border-radius: 10px;
+}
+
+.leaf {
+    position: absolute;
+    bottom: 100px;
+    left: 10px;
+    width: 55px;
+    height: 25px;
+    background: #78a967;
+    border-radius: 100% 0 100% 0;
+    transform: rotate(-30deg);
+}
+
+.leaf.right {
+    left: 65px;
+    bottom: 140px;
+    transform: rotate(30deg) scaleX(-1);
+}
+
+.flower-head {
+    position: absolute;
+    top: 0;
+    left: 5px;
+    width: 120px;
+    height: 120px;
+    animation: bloom 3s ease-out forwards;
+    transform-origin: bottom center;
+}
+
+.lily-petal {
+    position: absolute;
+    width: 45px;
+    height: 90px;
+    left: 38px;
+    top: 10px;
+    background: linear-gradient(to top, #e56ea8, #fff1f8, #ffb9da);
+    border: 1px solid #f2a8cc;
+    border-radius: 50% 50% 40% 40%;
+    transform-origin: bottom center;
+    box-shadow: 0 0 15px #ffafd4;
+}
+
+.lily-petal:nth-child(1) {
+    transform: rotate(-55deg);
+}
+
+.lily-petal:nth-child(2) {
+    transform: rotate(55deg);
+}
+
+.lily-petal:nth-child(3) {
+    transform: rotate(-25deg);
+}
+
+.lily-petal:nth-child(4) {
+    transform: rotate(25deg);
+}
+
+.lily-petal:nth-child(5) {
+    height: 100px;
+    transform: rotate(0deg);
+    background: linear-gradient(#fff5fa, #e77aaa);
+}
+
+.flower-center {
+    position: absolute;
+    top: 72px;
+    left: 49px;
+    width: 22px;
+    height: 22px;
+    background: radial-gradient(circle, #ffe39a, #d4a145);
+    border-radius: 50%;
+    box-shadow: 0 0 20px #ffe6a5;
+}
+
+.letter-section {
+    padding: 70px 15px;
+    margin: 40px auto;
+    background: radial-gradient(circle, #fff0f7, #ffd6e7, #ffb9d8);
+    border-radius: 40px;
+    max-width: 1000px;
+    position: relative;
+    overflow: hidden;
+}
+
+.letter-section h2 {
+    margin-bottom: 50px;
+}
+
+.heart-container {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px 10px;
+}
+
+.heart-shape {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translateX(-50%);
+    filter: drop-shadow(0 0 20px #ed79b3);
+    z-index: 0;
+}
+
+.heart-shape::before,
+.heart-shape::after {
+    content: "";
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    background: #fbbbd9;
+    border: 2px solid #f08bbb;
+    border-radius: 50% 50% 0 0;
+}
+
+.heart-shape::before {
+    left: 50%;
+    transform: rotate(-45deg);
+    transform-origin: 0 100%;
+}
+
+.heart-shape::after {
+    left: 0;
+    transform: rotate(45deg);
+    transform-origin: 100% 100%;
+}
+
+.letter-content {
+    position: relative;
+    z-index: 2;
+    background: #fff8fc;
+    border: 2px solid #f3a3c8;
+    border-radius: 30px;
+    padding: clamp(25px, 6vw, 50px);
+    line-height: 2;
+    text-align: left;
+    box-shadow: 0 0 30px #e87db344;
+    opacity: 0;
+    transform: translateY(50px) scale(0.8);
+    transition: 1.5s;
+}
+
+.letter-content.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.letter-content h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.letter-content p {
+    font-size: 17px;
+    margin-bottom: 22px;
+}
+
+.signature {
+    text-align: right;
+    font-style: italic;
+    color: #c0447e;
+    margin-top: 35px;
+}
+
+.second-garden {
+    padding: 50px 15px;
+    margin-top: 50px;
+    background: linear-gradient(180deg, #fff0f7, #ffd3e6);
+    border-radius: 35px;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 2s;
+}
+
+.second-garden.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.realization {
+    max-width: 750px;
+    background: #fff7fb;
+    border: 2px solid #f5b4d1;
+    border-radius: 30px;
+    margin: 50px auto;
+    padding: 35px;
+    line-height: 2;
+    box-shadow: 0 0 30px #e87db333;
+}
+
+.realization p {
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.final {
+    font-size: 21px;
+    line-height: 2;
+    padding: 50px 15px;
+    color: #c0447e;
+}
+
+.heart-float {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    animation: floatHeart linear forwards;
+    z-index: 10;
+}
+
+.falling-petal {
+    position: fixed;
+    top: -40px;
+    pointer-events: none;
+    animation: falling linear forwards;
+    z-index: 5;
+}
+
+.butterfly {
+    position: fixed;
+    font-size: 30px;
+    animation: butterflyFly 12s linear forwards;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.sparkle {
+    position: fixed;
+    pointer-events: none;
+    animation: sparkle 2s forwards;
+    z-index: 5;
+}
+
+@keyframes sway {
+    0%, 100% {
+        transform: rotate(-5deg);
+    }
+    50% {
+        transform: rotate(5deg);
+    }
+}
+
+@keyframes bloom {
+    0% {
+        transform: scale(0.1);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        text-shadow: 0 0 10px #f8bbd0;
+    }
+    50% {
+        text-shadow: 0 0 30px #e887b0;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes flowerGrow {
+    from {
+        transform: translateY(80px) scale(0.5);
+    }
+    to {
+        transform: translateY(0) scale(1.1);
+    }
+}
+
+@keyframes floatHeart {
+    to {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes falling {
+    to {
+        transform: translateY(120vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@keyframes butterflyFly {
+    0% {
+        left: -10%;
+        top: 30%;
+    }
+    50% {
+        left: 50%;
+        top: 15%;
+    }
+    100% {
+        left: 110%;
+        top: 40%;
+        opacity: 0;
+    }
+}
+
+@keyframes sparkle {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.5);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 600px) {
+    .garden {
+        gap: 0;
+        transform: scale(0.9);
+        margin: 0 -20px;
+    }
+
+    .lily {
+        width: 110px;
+    }
+
+    .letter-content p,
+    .realization p {
+        font-size: 15px;
+    }
+
+    .letter-section {
+        padding: 30px 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+
+    <h1>For My Baby Alexia Belle Soliva 🌸</h1>
+
+    <p>
+        To my pretty baby, Alexia Belle.<br>
+        I made this little garden just for you.<br>
+        There are things my heart wants you to know.<br>
+        Please take your time reading them. 💗
+    </p>
+
+    <button onclick="openGift()">Open Your Little Gift 💌</button>
+
+    <div class="garden-intro">
+        <div class="intro-flower">🌸</div>
+        <div class="intro-flower">🌷</div>
+        <div class="intro-flower">🌸</div>
+        <div class="intro-flower">🌷</div>
+        <div class="intro-flower">🌸</div>
+    </div>
+
+</div>
+
+<div class="main" id="main">
+
+    <h2>For My Pretty Lily, Alexia 🌷</h2>
+
+    <p class="subtitle">
+        If I could give you a garden, every flower would remind you
+        how much you mean to me.
+    </p>
+
+    <div class="garden">
+
+        <div class="lily">
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf right"></div>
+
+            <div class="flower-head">
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="flower-center"></div>
+            </div>
+        </div>
+
+        <div class="lily">
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf right"></div>
+
+            <div class="flower-head">
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="flower-center"></div>
+            </div>
+        </div>
+
+        <div class="lily">
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf right"></div>
+
+            <div class="flower-head">
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="lily-petal"></div>
+                <div class="flower-center"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="subtitle">
+        These lilies are for you, my baby.<br>
+        Every petal carries a little piece of my heart. 💗
+    </p>
+
+    <button onclick="showLetter()">Open My Heart and Read My Letter 💌</button>
+
+    <div class="letter-section" id="letterSection">
+
+        <h2>My Heart Is Yours 💗</h2>
+
+        <div class="heart-container">
+
+            <div class="heart-shape"></div>
+
+            <div class="letter-content" id="letter">
+
+                <h2>I'm Sorry, My Baby Alexia 💗</h2>
+
+                <p>My dearest Alexia Belle Soliva, my baby,</p>
+
+                <p>
+                    I don't even know where to begin, because there are so many things
+                    I wish I could have done better. I've spent time thinking about
+                    everything, about my actions, my words, and the way I made you feel.
+                    And the more I reflect, the more I realize that loving someone
+                    isn't just about saying I love you. It's about understanding,
+                    listening, being considerate, and making sure that the person
+                    you love feels heard and valued.
+                </p>
+
+                <p>
+                    I'm sorry for the times I failed to understand you. I'm sorry
+                    if I made you feel like your feelings weren't important, or
+                    if I made things harder when all you needed was understanding.
+                    I never wanted to be the reason for your sadness, but I know
+                    that good intentions don't erase the pain caused by my actions.
+                </p>
+
+                <p>
+                    I've realized that sometimes I become too focused on my own
+                    feelings that I forget to fully understand yours. I realize
+                    now that I should listen more, understand more, and love you
+                    in ways that make you feel safe, appreciated, and respected.
+                </p>
+
+                <p>
+                    But I also hope that someday, when you're ready, you'll
+                    consider my feelings too. I have feelings that sometimes
+                    I don't know how to express properly. I have things that
+                    hurt me too, and sometimes I just wish we could understand
+                    each other instead of letting our feelings become something
+                    that pushes us apart.
+                </p>
+
+                <p>
+                    I'm not saying this to blame you or make you feel guilty.
+                    I just hope that in our relationship, both of our hearts
+                    can have a place to speak, to be understood, and to feel loved.
+                    I want us to be able to talk honestly, even when things are hard.
+                </p>
+
+                <p>
+                    I know that an apology isn't enough if nothing changes.
+                    I want to become someone who doesn't just promise to do better,
+                    but actually shows it through my actions. Someone who listens
+                    without immediately defending himself, who understands your
+                    feelings, and who also learns to communicate his own feelings
+                    with patience and honesty.
+                </p>
+
+                <p>
+                    I love you, and I don't want that love to become something
+                    that makes either of us feel unheard. I want it to be a love
+                    where we can grow, learn, forgive, and understand each other
+                    little by little.
+                </p>
+
+                <p>
+                    I don't expect this letter to fix everything immediately.
+                    I just wanted you to know that I've been reflecting,
+                    that I recognize the things I need to change, and that
+                    I'm genuinely sorry.
+                </p>
+
+                <p>
+                    If you need time, I'll respect that. And if you're willing
+                    to talk, I hope we can listen to each other with open hearts.
+                </p>
+
+                <p>
+                    Thank you for being someone who means so much to me.
+                    I hope that one day, these words won't just be something
+                    you read, but something you can see through the way I treat you.
+                </p>
+
+                <h2>What I Feel, Too 💗</h2>
+
+                <p>
+                    I hope someday you'll truly acknowledge and understand what
+                    I feel, too. Sometimes, I find it hard to express my emotions
+                    properly, but deep inside, I'm just afraid of losing you.
+                    You're someone who means so much to me, and the thought of
+                    losing what we have makes me scared.
+                </p>
+
+                <p>
+                    Honestly, I get jealous more easily than you probably think,
+                    and I know that's something I need to work on. But I hope
+                    you'll also understand that behind that jealousy is someone
+                    who loves you deeply, someone who's scared of losing the
+                    person he cares about so much.
+                </p>
+
+                <p>
+                    I'm not asking you to change everything just to make me feel
+                    better. I'm only asking you to consider my feelings, to
+                    reassure me when I need it, and to understand me the same
+                    way I try to understand you.
+                </p>
+
+                <p>
+                    Sometimes I get overwhelmed by my own thoughts and emotions,
+                    and I wish I knew how to express them better. I don't want
+                    to keep everything inside until it becomes too much.
+                    I want us to be able to talk about what hurts us before
+                    it becomes something that damages what we have.
+                </p>
+
+                <p>
+                    I want to feel loved, too. I want to love you without
+                    constantly feeling hurt, scared, or uncertain. I want
+                    a relationship where we can both feel secure, where
+                    neither of us has to hide our feelings just to avoid
+                    misunderstandings.
+                </p>
+
+                <p>
+                    I don't want my love for you to become something that
+                    silently hurts me. I want it to be something that makes
+                    both of us happy, understood, and appreciated.
+                </p>
+
+                <p>
+                    I love you, and that's why I'm trying to open up about
+                    the things that hurt me. I hope you won't see this as
+                    me trying to blame you, but as me asking you to understand
+                    my heart, too.
+                </p>
+
+                <p>
+                    Because I want us to work. I hope we can learn to love
+                    each other in a way that doesn't leave either of us hurting.
+                    I hope that when we have misunderstandings, we can choose
+                    to listen instead of making each other feel alone.
+                </p>
+
+                <p>
+                    I know I can't promise to be perfect. But I can promise
+                    to keep learning, to communicate better, and to be more
+                    considerate of your feelings.
+                </p>
+
+                <p class="signature">
+                    I'm sorry, my baby Alexia. I love you so much. 💗<br>
+                    From someone who is learning to love you better.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <button onclick="showAfterLetter()">Continue to My Promise 🌸</button>
+
+    <div class="second-garden" id="secondGarden">
+
+        <h2>After My Heart Has Spoken 🌷</h2>
+
+        <p class="subtitle">
+            And now, my baby, I want to give you another garden.<br>
+            One that blooms with hope, understanding, and a promise to do better.
+        </p>
+
+        <div class="garden">
+
+            <div class="lily">
+                <div class="stem"></div>
+                <div class="leaf"></div>
+                <div class="leaf right"></div>
+
+                <div class="flower-head">
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="flower-center"></div>
+                </div>
+            </div>
+
+            <div class="lily">
+                <div class="stem"></div>
+                <div class="leaf"></div>
+                <div class="leaf right"></div>
+
+                <div class="flower-head">
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="flower-center"></div>
+                </div>
+            </div>
+
+            <div class="lily">
+                <div class="stem"></div>
+                <div class="leaf"></div>
+                <div class="leaf right"></div>
+
+                <div class="flower-head">
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="lily-petal"></div>
+                    <div class="flower-center"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="realization">
+
+            <h2>My Realization 🌸</h2>
+
+            <p>
+                Love isn't about always being right.
+                It isn't about winning every argument or proving
+                whose feelings matter more.
+            </p>
+
+            <p>
+                It's about two people learning to understand each other.
+                Two hearts that may feel differently but still deserve
+                patience, kindness, and respect.
+            </p>
+
+            <p>
+                I realize that I need to become better, not just for you,
+                but because I want to be someone who knows how to love
+                without hurting the person he loves.
+            </p>
+
+            <p>
+                And I hope you'll also understand that behind my mistakes
+                is a heart that sometimes struggles to express itself,
+                a heart that also wishes to be understood.
+            </p>
+
+            <p>
+                I hope we can both learn that love isn't about making
+                someone feel guilty for being hurt. It's about listening,
+                understanding, and trying to make things better together.
+            </p>
+
+            <p>
+                I know I can't promise to be perfect. But I can promise
+                to keep learning, to communicate better, and to be more
+                considerate of your feelings.
+            </p>
+
+        </div>
+
+        <div class="realization">
+
+            <h2>My Promise to You, Alexia 💗</h2>
+
+            <p>
+                I want to listen to you more, understand you better,
+                and become more patient when things get difficult.
+            </p>
+
+            <p>
+                I want to express my jealousy and fears honestly
+                without making you feel controlled or blamed.
+            </p>
+
+            <p>
+                I also hope that when I express something that hurts me,
+                you'll listen with an open heart. I want both of us
+                to have the chance to explain what we feel.
+            </p>
+
+            <p>
+                I want our relationship to be a place where we both
+                feel respected, appreciated, and loved.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="final">
+
+        <h2>For My Baby, Alexia Belle Soliva 🌸</h2>
+
+        <p>
+            If these lilies could speak,<br>
+            they would tell you how sorry I am.
+        </p>
+
+        <p>
+            And if they could make one wish,<br>
+            they would wish for two hearts<br>
+            to understand each other again. 💗
+        </p>
+
+        <p style="margin-top:30px;">
+            Thank you for reading this, my baby Alexia.<br>
+            You don't have to answer right away.<br>
+            I just wanted you to know what's in my heart.
+        </p>
+
+        <p style="font-size:35px; margin-top:20px;">
+            🌸 💗 🌸
+        </p>
+
+        <h2 style="margin-top:40px;">
+            I Love You, Alexia Belle Soliva 💗
+        </h2>
+
+        <p>
+            Forever with love,<br>
+            Your baby.
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+function openGift() {
+    const intro = document.getElementById("intro");
+
+    intro.style.transform = "scale(1.5)";
+    intro.style.opacity = "0";
+
+    setTimeout(function() {
+        intro.style.display = "none";
+
+        document.getElementById("main").style.display = "block";
+
+        window.scrollTo(0, 0);
+
+        createHearts();
+        createButterflies();
+        createSparkles();
+    }, 1500);
+}
+
+function showLetter() {
+    const letter = document.getElementById("letter");
+
+    letter.classList.add("show");
+
+    document.getElementById("letterSection").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+    createHearts();
+    createSparkles();
+    createButterflies();
+}
+
+function showAfterLetter() {
+    const garden = document.getElementById("secondGarden");
+
+    garden.classList.add("show");
+
+    garden.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+    createHearts();
+    createButterflies();
+    createSparkles();
+}
+
+function createHearts() {
+    for (let i = 0; i < 25; i++) {
+        setTimeout(function() {
+            const heart = document.createElement("div");
+
+            heart.className = "heart-float";
+
+            heart.innerHTML = ["💗", "💕", "💖", "🌸", "💓"][
+                Math.floor(Math.random() * 5)
+            ];
+
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.fontSize = (15 + Math.random() * 25) + "px";
+            heart.style.animationDuration = (5 + Math.random() * 6) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(function() {
+                heart.remove();
+            }, 12000);
+        }, i * 150);
+    }
+}
+
+function createButterflies() {
+    for (let i = 0; i < 5; i++) {
+        setTimeout(function() {
+            const butterfly = document.createElement("div");
+
+            butterfly.className = "butterfly";
+            butterfly.innerHTML = ["🦋", "🦋", "🦋"][
+                Math.floor(Math.random() * 3)
+            ];
+
+            butterfly.style.top = (15 + Math.random() * 60) + "vh";
+
+            document.body.appendChild(butterfly);
+
+            setTimeout(function() {
+                butterfly.remove();
+            }, 12000);
+        }, i * 1000);
+    }
+}
+
+function createSparkles() {
+    for (let i = 0; i < 30; i++) {
+        setTimeout(function() {
+            const sparkle = document.createElement("div");
+
+            sparkle.className = "sparkle";
+            sparkle.innerHTML = "✨";
+
+            sparkle.style.left = Math.random() * 100 + "vw";
+            sparkle.style.top = Math.random() * 100 + "vh";
+            sparkle.style.fontSize = (10 + Math.random() * 20) + "px";
+
+            document.body.appendChild(sparkle);
+
+            setTimeout(function() {
+                sparkle.remove();
+            }, 2000);
+        }, i * 100);
+    }
+}
+
+setInterval(function() {
+    const petal = document.createElement("div");
+
+    petal.className = "falling-petal";
+
+    petal.innerHTML = ["🌸", "🌷", "💗"][
+        Math.floor(Math.random() * 3)
+    ];
+
+    petal.style.left = Math.random() * 100 + "vw";
+    petal.style.fontSize = (12 + Math.random() * 20) + "px";
+    petal.style.animationDuration = (7 + Math.random() * 7) + "s";
+
+    document.body.appendChild(petal);
+
+    setTimeout(function() {
+        petal.remove();
+    }, 15000);
+}, 600);
+</script>
+
+</body>
+</html>
